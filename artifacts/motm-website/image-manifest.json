@@ -1,0 +1,155 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "A cinematic, editorial-style photograph of a modern industrial manufacturing facility control room. Dark and moody lighting with subtle cyan/blue screen glows reflecting off brushed metal surfaces. Highly professional B2B tone. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "Hero",
+    "path": "/images/hero-poster.jpg"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Abstract editorial photography representing targeted strategy. A sharp metallic dart hitting the center of a machined steel target, shallow depth of field, dark background with subtle blue/cyan rim lighting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Services",
+    "path": "/images/service-abm.jpg"
+  },
+  {
+    "id": "service-omnichannel",
+    "prompt": "Abstract representation of interconnected communication networks in an industrial setting. Fiber optic cables glowing faintly in cyan/blue tones against a dark metallic background. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Services",
+    "path": "/images/service-omnichannel.jpg"
+  },
+  {
+    "id": "service-lead-gen",
+    "prompt": "Editorial photograph of an upward trending graph subtly etched into dark steel or slate. Dramatic directional lighting highlighting the texture. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Services",
+    "path": "/images/service-lead-gen.jpg"
+  },
+  {
+    "id": "service-embedded-team",
+    "prompt": "Cinematic shot of a diverse team of engineers in a modern dark-toned boardroom, looking at a glowing holographic-style blueprint projection (abstract). Professional B2B atmosphere. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Services",
+    "path": "/images/service-embedded-team.jpg"
+  },
+  {
+    "id": "industry-manufacturing",
+    "prompt": "Heavy industrial manufacturing floor seen from a high angle. Sparks flying from a distant welding robot, deep shadows, moody cinematic lighting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Industries",
+    "path": "/images/industry-manufacturing.jpg"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "Close up of complex machined metal engineering components. Shallow depth of field, dark aesthetic, lit with cool blue and cyan undertones. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Industries",
+    "path": "/images/industry-engineering.jpg"
+  },
+  {
+    "id": "industry-precision",
+    "prompt": "Macro photography of an extremely high-tolerance precision titanium component resting on a dark carbon fiber surface. Flawless surface finish, studio lighting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Industries",
+    "path": "/images/industry-precision.jpg"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "A sleek, dark robotic arm in a modern automation facility. Clean lines, dark background, accented by thin cyan LED status strips on the robot. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Industries",
+    "path": "/images/industry-automation.jpg"
+  },
+  {
+    "id": "industry-epc",
+    "prompt": "Massive engineering procurement construction project at dusk. Silhouette of complex steel structures and cranes against a deep twilight sky with moody lighting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Industries",
+    "path": "/images/industry-epc.jpg"
+  },
+  {
+    "id": "proof-epc",
+    "prompt": "Abstract representation of structured growth. Stacked raw steel beams forming an upward stair pattern in a dark warehouse setting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "Proof",
+    "path": "/images/proof-epc.jpg"
+  },
+  {
+    "id": "proof-precision",
+    "prompt": "Abstract representation of high value. A single glowing blue machined gear among dozens of dark matte gears. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "Proof",
+    "path": "/images/proof-precision.jpg"
+  },
+  {
+    "id": "proof-automation",
+    "prompt": "Abstract representation of accelerated speed in industry. Motion blur of a robotic process on a dark assembly line, lit with cyan accents. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "Proof",
+    "path": "/images/proof-automation.jpg"
+  },
+  {
+    "id": "insight-lead-gen",
+    "prompt": "A solitary glowing light bulb suspended in a dark industrial space, representing an idea or opportunity found in the dark. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Insights",
+    "path": "/images/insight-lead-gen.jpg"
+  },
+  {
+    "id": "insight-abm",
+    "prompt": "A macro shot of a precise laser beam cutting through metal in a dark environment, representing highly targeted strategy. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Insights",
+    "path": "/images/insight-abm.jpg"
+  },
+  {
+    "id": "insight-followup",
+    "prompt": "A sleek modern desk with a dark-toned metallic phone receiver resting off the hook, dramatic rim lighting. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "Insights",
+    "path": "/images/insight-followup.jpg"
+  },
+  {
+    "id": "og-image",
+    "prompt": "A beautiful, premium B2B editorial composition. A dark slate background featuring abstract glowing cyan and blue lines intersecting like a strategic grid over subtle industrial textures. No text, no logos, no watermarks anywhere in the frame.",
+    "aspect": "1.91:1",
+    "width": 1200,
+    "height": 630,
+    "section": "SEO",
+    "path": "/images/og-image.jpg"
+  }
+]
