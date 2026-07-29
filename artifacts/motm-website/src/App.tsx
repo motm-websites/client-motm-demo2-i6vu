@@ -4,6 +4,8 @@ import { Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
 import { PopupFormProvider } from './context/PopupFormContext';
 
 import Home from './pages/Home';
+import InsightsPage from './pages/InsightsPage';
+import InsightsPostPage from './pages/InsightsPostPage';
 import ComingSoon from './components/layout/ComingSoon';
 import NotFound from './pages/not-found';
 import Layout from './components/layout/Layout';
@@ -36,9 +38,8 @@ function Router() {
             <Layout><ComingSoon /></Layout>
           </Route>
           
-          <Route path="/insights">
-            <Layout><ComingSoon /></Layout>
-          </Route>
+          <Route path="/insights" component={InsightsPage} />
+          <Route path="/insights/:slug" component={InsightsPostPage} />
           
           <Route path="/about">
             <Layout><ComingSoon /></Layout>

@@ -29,3 +29,8 @@ export const pathDraw: Variants = {
   hidden: { pathLength: 0, opacity: 0 },
   visible: { pathLength: 1, opacity: 1, transition: { duration: 1.5, ease: "easeInOut" } }
 };
+
+export const staggerItem: Variants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } }
+};
