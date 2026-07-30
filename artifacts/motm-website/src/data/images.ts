@@ -18,5 +18,5 @@ export const images: Record<string, string | null> = {
   "insight-lead-gen":     "/images/insight-lead-gen.webp",
   "insight-abm":          "/images/insight-abm.webp",
   "insight-followup":     "/images/insight-followup.webp",
-  "og-image":             null,
+  "og-image":             "/images/og-image.webp",
 };

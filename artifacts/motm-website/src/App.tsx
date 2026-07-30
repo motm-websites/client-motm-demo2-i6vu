@@ -66,7 +66,7 @@ function App() {
         <meta property="og:title" content="MOTM Technologies — B2B Lead Generation" />
         <meta property="og:description" content="Structured B2B growth systems for industrial and engineering businesses." />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="/images/og-image.jpg" />
+        <meta property="og:image" content="/images/og-image.webp" />
         <meta name="twitter:card" content="summary_large_image" />
       </Helmet>
       <PopupFormProvider>
