@@ -7,6 +7,13 @@ import Layout from '@/components/layout/Layout';
 import { usePopupForm } from '@/context/PopupFormContext';
 import { fadeUp, staggerContainer, staggerItem } from '@/lib/animations';
 
+// ── Image map (slug → webp path) ──────────────────────────────
+const POST_IMAGES: Record<string, string> = {
+  'why-industrial-companies-struggle-lead-generation': '/images/insight-lead-gen.webp',
+  'abm-vs-generic-outreach-manufacturing-sales':       '/images/insight-abm.webp',
+  'the-follow-up-problem-engineering-firms':           '/images/insight-followup.webp',
+};
+
 // ── Post data ─────────────────────────────────────────────────
 // Add new posts here. slug must match InsightsPostPage registry.
 const posts = [
@@ -52,7 +59,6 @@ function formatDate(iso: string): string {
 
 // ── PostCard ──────────────────────────────────────────────────
 function PostCard({ post }: { post: (typeof posts)[number] }) {
-  const { Icon } = post;
   return (
     <motion.div variants={staggerItem}>
       <Link href={`/insights/${post.slug}`} className="group block h-full">
@@ -74,26 +80,17 @@ function PostCard({ post }: { post: (typeof posts)[number] }) {
             (e.currentTarget as HTMLElement).style.boxShadow = 'none';
           }}
         >
-          {/* Icon panel */}
+          {/* Image panel */}
           <div
-            className="relative overflow-hidden rounded-t-2xl flex items-center justify-center"
-            style={{ height: '160px', background: 'var(--bg-secondary)' }}
+            className="relative overflow-hidden rounded-t-2xl"
+            style={{ height: '160px' }}
           >
-            {/* Blueprint grid */}
-            <div className="absolute inset-0 blueprint-grid opacity-60" />
-            <div
-              className="absolute inset-0"
-              style={{
-                background:
-                  'radial-gradient(ellipse at center, rgba(0,212,255,0.08) 0%, transparent 70%)',
-              }}
+            <img
+              src={POST_IMAGES[post.slug]}
+              alt={post.title}
+              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
-            <Icon
-              size={64}
-              className="relative z-10"
-              style={{ color: 'var(--accent-cyan)', opacity: 0.18 }}
-              strokeWidth={1}
-            />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[var(--bg-panel)] opacity-60" />
             <div
               className="absolute bottom-3 left-4 flex items-center gap-2 rounded-full px-3 py-1"
               style={{

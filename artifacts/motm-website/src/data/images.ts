@@ -1,22 +1,22 @@
-// Image registry - mapping all image slots to null for now.
-// The design system uses fallback themed icon-panels when images are null.
+// Image registry — all slots now point to real downloaded assets.
+// Drop-in replacement: swap paths here if assets change.
 
 export const images: Record<string, string | null> = {
-  "hero-poster": null,
-  "service-abm": null,
-  "service-omnichannel": null,
-  "service-lead-gen": null,
-  "service-embedded-team": null,
-  "industry-manufacturing": null,
-  "industry-engineering": null,
-  "industry-precision": null,
-  "industry-automation": null,
-  "industry-epc": null,
-  "proof-epc": null,
-  "proof-precision": null,
-  "proof-automation": null,
-  "insight-lead-gen": null,
-  "insight-abm": null,
-  "insight-followup": null,
-  "og-image": null,
+  "hero-poster":          "/images/hero-poster.webp",
+  "service-abm":          "/images/service-abm.webp",
+  "service-omnichannel":  "/images/service-omnichannel.webp",
+  "service-lead-gen":     "/images/service-lead-gen.webp",
+  "service-embedded-team":"/images/service-embedded-team.webp",
+  "industry-manufacturing":"/images/industry-manufacturing.webp",
+  "industry-engineering": "/images/industry-engineering.webp",
+  "industry-precision":   "/images/industry-precision.webp",
+  "industry-automation":  "/images/industry-automation.webp",
+  "industry-epc":         "/images/industry-epc.webp",
+  "proof-epc":            "/images/proof-epc.webp",
+  "proof-precision":      "/images/proof-precision.webp",
+  "proof-automation":     "/images/proof-automation.webp",
+  "insight-lead-gen":     "/images/insight-lead-gen.webp",
+  "insight-abm":          "/images/insight-abm.webp",
+  "insight-followup":     "/images/insight-followup.webp",
+  "og-image":             null,
 };

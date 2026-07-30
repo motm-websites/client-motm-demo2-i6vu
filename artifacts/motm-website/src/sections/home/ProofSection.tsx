@@ -7,6 +7,12 @@ import { Badge } from '@/components/ui/badge';
 import { COMPANY } from '@/data/company';
 import { staggerContainer, fadeUp } from '@/lib/animations';
 
+const PROOF_IMAGES: Record<string, string> = {
+  "epc-pipeline":    "/images/proof-epc.webp",
+  "precision-growth":"/images/proof-precision.webp",
+  "abm-automation":  "/images/proof-automation.webp",
+};
+
 export function ProofSection() {
   return (
     <section className="py-32 relative blueprint-grid">
@@ -26,11 +32,15 @@ export function ProofSection() {
         >
           {COMPANY.caseStudies.map((study, i) => (
             <motion.div key={study.id} variants={fadeUp}>
-              <GlassCard interactive className="h-full flex flex-col overflow-hidden">
-                {/* Image Placeholder Panel */}
-                <div className="h-48 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)] relative overflow-hidden flex items-center justify-center">
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,212,255,0.05)_0%,transparent_100%)]" />
-                  <svg className="w-16 h-16 text-[var(--border-subtle)] absolute opacity-20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+              <GlassCard interactive className="h-full flex flex-col overflow-hidden group">
+                {/* Case study image */}
+                <div className="relative h-48 overflow-hidden">
+                  <img
+                    src={PROOF_IMAGES[study.id]}
+                    alt={study.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[var(--bg-panel)]" />
                   <Badge className="absolute top-4 left-4 border-none bg-black/60 backdrop-blur-md">{study.clientType}</Badge>
                 </div>
 

@@ -14,6 +14,13 @@ const ICONS = {
   "embedded-team": Users
 };
 
+const SERVICE_IMAGES: Record<string, string> = {
+  "abm":           "/images/service-abm.webp",
+  "omnichannel":   "/images/service-omnichannel.webp",
+  "lead-gen":      "/images/service-lead-gen.webp",
+  "embedded-team": "/images/service-embedded-team.webp",
+};
+
 export function ServicesSection() {
   const displayServices = COMPANY.services.filter(s => Object.keys(ICONS).includes(s.id));
 
@@ -35,20 +42,28 @@ export function ServicesSection() {
         >
           {displayServices.map((service) => {
             const Icon = ICONS[service.id as keyof typeof ICONS];
+            const imgSrc = SERVICE_IMAGES[service.id];
             
             return (
               <motion.div key={service.id} variants={fadeUp}>
                 <Link href="/services">
-                  <GlassCard interactive className="group h-full p-8 md:p-10 flex flex-col relative overflow-hidden min-h-[320px]">
-                    {/* Background Texture Icon */}
-                    <Icon className="absolute -bottom-10 -right-10 w-64 h-64 text-white opacity-[0.03] group-hover:scale-110 transition-transform duration-700 pointer-events-none" />
-                    
-                    <div className="relative z-10 flex-1">
-                      <div className="p-4 bg-[rgba(255,255,255,0.05)] rounded-2xl inline-flex mb-8 group-hover:bg-[rgba(0,212,255,0.1)] group-hover:text-[var(--accent-cyan)] transition-colors">
+                  <GlassCard interactive className="group h-full flex flex-col relative overflow-hidden">
+                    {/* Service image panel */}
+                    <div className="relative h-48 overflow-hidden">
+                      <img
+                        src={imgSrc}
+                        alt={service.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[var(--bg-panel)]" />
+                    </div>
+
+                    <div className="relative z-10 flex-1 p-8 md:p-10 flex flex-col">
+                      <div className="p-4 bg-[rgba(255,255,255,0.05)] rounded-2xl inline-flex mb-6 group-hover:bg-[rgba(0,212,255,0.1)] group-hover:text-[var(--accent-cyan)] transition-colors">
                         <Icon className="w-8 h-8" />
                       </div>
                       
-                      <h3 className="text-2xl font-heading font-bold text-white mb-4 pr-12">
+                      <h3 className="text-2xl font-heading font-bold text-white mb-4 pr-4">
                         {service.title}
                       </h3>
                       
@@ -57,7 +72,7 @@ export function ServicesSection() {
                       </p>
                     </div>
 
-                    <div className="relative z-10 mt-8 flex items-center text-[var(--accent-cyan)] font-medium opacity-0 group-hover:opacity-100 transition-opacity translate-y-4 group-hover:translate-y-0">
+                    <div className="relative z-10 px-8 md:px-10 pb-8 flex items-center text-[var(--accent-cyan)] font-medium opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0">
                       Explore Service <span className="ml-2">→</span>
                     </div>
                   </GlassCard>

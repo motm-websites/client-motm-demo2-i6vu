@@ -4,10 +4,14 @@ import { Link } from 'wouter';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { COMPANY } from '@/data/company';
-import { TrendingDown, Target, PhoneOff } from 'lucide-react';
 import { staggerContainer, fadeUp } from '@/lib/animations';
 
-const ICONS = [TrendingDown, Target, PhoneOff];
+// Insight images mapped in the same order as COMPANY.insights
+const INSIGHT_IMAGES = [
+  "/images/insight-lead-gen.webp",
+  "/images/insight-abm.webp",
+  "/images/insight-followup.webp",
+];
 
 export function InsightsSection() {
   return (
@@ -27,16 +31,20 @@ export function InsightsSection() {
           className="grid grid-cols-1 md:grid-cols-3 gap-6"
         >
           {COMPANY.insights.map((insight, i) => {
-            const Icon = ICONS[i];
+            const imgSrc = INSIGHT_IMAGES[i];
             
             return (
               <motion.div key={insight.id} variants={fadeUp}>
                 <Link href="/insights">
                   <GlassCard interactive className="h-full flex flex-col group">
-                    {/* Icon Panel Graphic */}
-                    <div className="h-56 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)] relative overflow-hidden flex items-center justify-center">
-                      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,102,255,0.1)_0%,transparent_100%)] group-hover:opacity-50 transition-opacity duration-500" />
-                      <Icon className="w-24 h-24 text-[var(--border-subtle)] opacity-20 group-hover:scale-110 group-hover:text-[var(--accent-blue)] group-hover:opacity-40 transition-all duration-700" />
+                    {/* Insight image panel */}
+                    <div className="relative h-56 overflow-hidden border-b border-[var(--border-subtle)]">
+                      <img
+                        src={imgSrc}
+                        alt={insight.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[var(--bg-panel)] opacity-80" />
                       <div className="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md border border-[var(--border-subtle)] rounded-full px-3 py-1 text-xs font-semibold text-white">
                         {insight.category}
                       </div>

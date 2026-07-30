@@ -25,10 +25,17 @@ export function HeroSection() {
         className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_center,#050B16_0%,#000308_100%)]"
         style={{ y }}
       >
-        <div id="hero-media-layer" className="absolute inset-0 w-full h-full object-cover">
-          {/* Video tag placeholder */}
+        {/* Hero poster image */}
+        <div id="hero-media-layer" className="absolute inset-0 w-full h-full">
+          <img
+            src="/images/hero-poster.webp"
+            alt=""
+            className="absolute inset-0 w-full h-full object-cover"
+          />
         </div>
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(5,11,22,0.25)_0%,rgba(5,11,22,0.75)_100%)] z-10" />
+        {/* Dark overlay so text remains legible */}
+        <div className="absolute inset-0 bg-[var(--bg-primary)] opacity-70 z-10" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(5,11,22,0.25)_0%,rgba(5,11,22,0.75)_100%)] z-20" />
       </motion.div>
 
       {/* Content Stack */}
@@ -41,7 +48,7 @@ export function HeroSection() {
         >
           <motion.div variants={fadeUp}>
             <Badge dot dotColor="cyan" className="mb-4">
-              B2B Lead Generation Partner for Industrial & Engineering Companies
+              B2B Lead Generation Partner for Industrial &amp; Engineering Companies
             </Badge>
           </motion.div>
 
