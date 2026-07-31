@@ -18,6 +18,15 @@ const POST_IMAGES: Record<string, string> = {
 // Add new posts here. slug must match InsightsPostPage registry.
 const posts = [
   {
+    slug: 'b2b-lead-generation-for-manufacturing-companies',
+    category: 'Landing',
+    readTime: '17 min read',
+    date: '2026-07-31',
+    title: 'B2B lead generation for manufacturing companies',
+    excerpt: 'Learn how B2B lead generation works for industrial and manufacturing companies — from strategy to qualified pipeline. Discover the channels, processes, and specialist approaches that drive results.',
+    Icon: TrendingDown,
+  },
+  {
     slug: 'why-industrial-companies-struggle-lead-generation',
     category: 'Lead Generation',
     readTime: '5 min read',

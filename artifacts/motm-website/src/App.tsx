@@ -8,6 +8,7 @@ import InsightsPage from './pages/InsightsPage';
 import InsightsPostPage from './pages/InsightsPostPage';
 import ComingSoon from './components/layout/ComingSoon';
 import NotFound from './pages/not-found';
+import B2bLeadGenerationForManufacturingCompaniesPage from './pages/B2bLeadGenerationForManufacturingCompaniesPage';
 import Layout from './components/layout/Layout';
 
 function Router() {
@@ -39,6 +40,7 @@ function Router() {
           </Route>
           
           <Route path="/insights" component={InsightsPage} />
+          <Route path="/insights/b2b-lead-generation-for-manufacturing-companies" component={B2bLeadGenerationForManufacturingCompaniesPage} />
           <Route path="/insights/:slug" component={InsightsPostPage} />
           
           <Route path="/about">
