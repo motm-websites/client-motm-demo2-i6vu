@@ -30,7 +30,7 @@ const posts = [
     slug: 'b2b-lead-generation-for-manufacturing-companies',
     category: 'Landing',
     readTime: '17 min read',
-    date: '2026-07-31',
+    date: '2026-09-07',
     title: 'B2B lead generation for manufacturing companies',
     excerpt: 'Learn how B2B lead generation works for industrial and manufacturing companies — from strategy to qualified pipeline. Discover the channels, processes, and specialist approaches that drive results.',
     Icon: TrendingDown,
