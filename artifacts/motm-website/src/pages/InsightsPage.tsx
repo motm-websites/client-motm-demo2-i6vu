@@ -18,6 +18,15 @@ const POST_IMAGES: Record<string, string> = {
 // Add new posts here. slug must match InsightsPostPage registry.
 const posts = [
   {
+    slug: 'account-based-marketing-for-industrial-companies',
+    category: 'Guide',
+    readTime: '1 min read',
+    date: '2026-09-07',
+    title: 'account-based marketing for industrial companies',
+    excerpt: 'Learn how account-based marketing for industrial companies aligns sales and marketing, prioritizes high-value accounts, and measures pipeline growth.',
+    Icon: TrendingDown,
+  },
+  {
     slug: 'b2b-lead-generation-for-manufacturing-companies',
     category: 'Landing',
     readTime: '17 min read',
